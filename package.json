@@ -22,14 +22,14 @@
     "dist"
   ],
   "keywords": [
-    "say",
-    "speech",
-    "synthesis",
-    "text-to-speech",
-    "tts",
-    "utilities",
+    "sayback",
     "cli",
-    "command-line-tool"
+    "command-line-tool",
+    "terminal",
+    "animation",
+    "typewriter",
+    "retro",
+    "text-effect"
   ],
   "author": "Nofil Zahid",
   "license": "ISC",
