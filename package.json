@@ -1,6 +1,6 @@
 {
   "name": "sayback",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A CLI tool that animates terminal text with a retro character-cycling typewriter effect.",
   "main": "dist/index.js",
   "type": "module",
@@ -22,14 +22,14 @@
     "dist"
   ],
   "keywords": [
-    "say",
-    "speech",
-    "synthesis",
-    "text-to-speech",
-    "tts",
-    "utilities",
+    "sayback",
     "cli",
-    "command-line-tool"
+    "command-line-tool",
+    "terminal",
+    "animation",
+    "typewriter",
+    "retro",
+    "text-effect"
   ],
   "author": "Nofil Zahid",
   "license": "ISC",
